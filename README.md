@@ -127,4 +127,4 @@ Most routes require a `Bearer` token. Creating and editing quizzes and hosting l
 
 ## Team
 
-G. Sameera, K. Sai Sree, N. Ruchitha, S. Sailaja, N. Guru Sreeja, S. Pavana
+Gundluru Sameera, Kothapalli Sai Sree, Nakkapalli Ruchitha, Sangaraju Sailaja, Nakka Guru Sreeja, Siddavatam Pavana
